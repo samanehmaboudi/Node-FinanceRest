@@ -1,0 +1,13 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #f9f9f9;
+}
+h1 {
+  color: #333;
+}
+#data-container {
+  background: #fff;
+  padding: 10px;
+  border: 1px solid #ccc;
+}

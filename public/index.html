@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Données Boursières</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+  <div class="container py-5">
+    <h1 class="text-center mb-4">Visualiseur de Données Boursières</h1>
+
+    <form id="search-form" class="input-group mb-4">
+      <input type="text" class="form-control" id="ticker-input" placeholder="Entrez un ticker (ex: TSLA)">
+      <button class="btn btn-primary" type="submit">Chercher</button>
+    </form>
+
+    <div id="data-container" class="card p-4 shadow-sm">
+      Entrez un ticker pour voir les données.
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
